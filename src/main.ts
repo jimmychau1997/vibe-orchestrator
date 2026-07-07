@@ -14,7 +14,8 @@
  */
 
 import { app, BrowserWindow, ipcMain, BrowserWindowConstructorOptions } from 'electron';
-import { spawn, ChildProcessWithoutNullStreams } from 'node:child_process';
+import { spawn, ChildProcessByStdio } from 'node:child_process';
+import type { Readable } from 'node:stream';
 import { join } from 'node:path';
 
 // ─── Window registry ──────────────────────────────────────────────
@@ -82,9 +83,9 @@ function createAllWindows(): void {
 // ─── Subprocess placeholder ───────────────────────────────────────
 // 后续 dispatch backend（Claude Code / Codex / OpenClaw）用。
 // MVP 净系 placeholder，证明 spawn channel 通。
-const backendProcesses = new Map<string, ChildProcessWithoutNullStreams>();
+const backendProcesses = new Map<string, ChildProcessByStdio<null, Readable, Readable>>();
 
-function spawnBackend(id: string, command: string, args: string[]): ChildProcessWithoutNullStreams {
+function spawnBackend(id: string, command: string, args: string[]): ChildProcessByStdio<null, Readable, Readable> {
   const proc = spawn(command, args, { stdio: ['ignore', 'pipe', 'pipe'] });
   backendProcesses.set(id, proc);
   // log placeholder — Week 3 接 WebSocket stream 畀 monitor window。
