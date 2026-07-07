@@ -10,7 +10,7 @@
  * construction via IF NOT EXISTS.
  */
 
-import Database from 'better-sqlite3';
+import Database = require('better-sqlite3');
 import type { Database as DB, Statement } from 'better-sqlite3';
 import type { KGNode, KGEdge } from '../codegraph/engine';
 

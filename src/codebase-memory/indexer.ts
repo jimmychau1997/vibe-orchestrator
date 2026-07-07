@@ -79,7 +79,7 @@ export class CodebaseIndexer {
       this.index.set(fi.path, fi);
     }
     let symbols = 0;
-    for (const fi of this.index.values()) symbols += fi.symbols.length;
+    for (const fi of Array.from(this.index.values())) symbols += fi.symbols.length;
     return { files: this.index.size, symbols, time: Date.now() - start };
   }
 
