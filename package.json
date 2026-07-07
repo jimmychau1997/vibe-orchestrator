@@ -1,0 +1,27 @@
+{
+  "name": "vibe-orchestrator",
+  "version": "0.1.0",
+  "description": "Universal AI Coding Dashboard for Beginners — Orca-like Electron app",
+  "license": "MIT",
+  "main": "src/main.ts",
+  "scripts": {
+    "start": "electron .",
+    "dev": "tsc && electron .",
+    "build": "tsc",
+    "lint": "eslint src/",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.0.0",
+    "electron-store": "^10.0.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/ws": "^8.18.0",
+    "electron": "^33.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^2.1.0"
+  }
+}
