@@ -117,10 +117,12 @@ ipcMain.handle('window:resize', (_e, id: string, width: number, height: number) 
   return { ok: true, id, width, height };
 });
 
-ipcMain.handle('backend:spawn', (_e, id: string, command: string, args: string[]) => {
+// preload.ts send `{ backend, args }`（single object）→ handler signature 要 match。
+// 之前系 `(id, command, args)` = mismatch，而家改成收 payload object。
+ipcMain.handle('backend:spawn', (_e, payload: { backend: string; args: string[] }) => {
   try {
-    spawnBackend(id, command, args);
-    return { ok: true, id };
+    spawnBackend(payload.backend, payload.backend, payload.args);
+    return { ok: true, id: payload.backend };
   } catch (err) {
     return { ok: false, error: (err as Error).message };
   }
