@@ -29,9 +29,9 @@
 | Asset | Size | 核心能力 | Copy pattern |
 |-------|------|---------|-------------|
 | Orca | ~/orca/ | Electron multi-window + subprocess | Electron shell |
-| SWARM | /mnt/xdisk/SWARM/ | multi-agent orchestrator + CONSTITUTION | planning + agent role |
-| Knowledge_Hub | /mnt/xdisk/Knowledge_Hub/ | 1098 TS + graph-engine + RAG | KGNode/Edge/Triple types |
-| Huntr_Bounty | /mnt/xdisk/Huntr_Bounty/ | VulnerabilityScanner AST | security scan |
+| SWARM | vendor/SWARM/ | multi-agent orchestrator + CONSTITUTION | planning + agent role |
+| Knowledge_Hub | vendor/Knowledge_Hub/ | 1098 TS + graph-engine + RAG | KGNode/Edge/Triple types |
+| Huntr_Bounty | vendor/Huntr_Bounty/ | VulnerabilityScanner AST | security scan |
 | compbot | SSD 73G | BaseHarness ABC pipeline | harness abstraction |
 | 1px gate | ~/1px/evolve/pre-merge-gate.sh | TC + test + smoke | quality gate |
 | mcp-shield | ~/1px/mcp-shield/ | audit + cost control | Pro tier |

@@ -2,7 +2,7 @@
  * engine.ts — Code Graph engine for VibeOrchestrator
  *
  * Interfaces copied verbatim from Knowledge_Hub graph-engine.ts (head 40 lines):
- *   /mnt/xdisk/Knowledge_Hub/src/core/graph-engine.ts
+ *   vendor/Knowledge_Hub/src/core/graph-engine.ts
  *
  * Storage: in-memory Map (id → node/edge). SQLite persistence deferred to
  * sqlite-store.ts (Week 2 milestone).

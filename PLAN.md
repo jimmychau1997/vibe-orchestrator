@@ -82,11 +82,11 @@ VibeOrchestrator（Electron app）
 |-------|------|-----------|
 | Electron | Electron + React + TypeScript | ~/orca/ |
 | Codebase memory | MCP server（Python/TS）+ file index + SQLite | [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) pattern + Knowledge_Hub graph-engine types |
-| Code graph | graph-engine KGNode/Edge/Triple + call graph analyzer | /mnt/xdisk/Knowledge_Hub/src/core/graph-engine.ts |
+| Code graph | graph-engine KGNode/Edge/Triple + call graph analyzer | vendor/Knowledge_Hub/src/core/graph-engine.ts |
 | 本地小 model | Ollama :11434 / Node1 :8081 | GB10 |
 | 云端 planning | Bailian / Zhipu / SenseAudio | user key |
 | Backend connect | subprocess + API + plugin config | Orca pattern |
-| Guardrail scanner | Python AST | /mnt/xdisk/Huntr_Bounty/src/ai_pwn_analyzer.py |
+| Guardrail scanner | Python AST | vendor/Huntr_Bounty/src/ai_pwn_analyzer.py |
 | Quality gate | TC gate + test + smoke | ~/1px/evolve/pre-merge-gate.sh |
 | Monitor | WebSocket + subprocess | Orca |
 
